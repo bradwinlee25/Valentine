@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>💖 Valentine Question 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #ffe6f0;
+      padding: 50px;
+    }
+    button {
+      padding: 15px 25px;
+      margin: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+      border: none;
+    }
+    .yes { background-color: #ff4d88; color: white; }
+    .no { background-color: #999; color: white; }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      max-width: 500px;
+      margin: auto;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card" id="content">
+  <h2>💌 Do you want to be my Valentine?</h2>
+  <button class="yes" onclick="yes()">YES</button>
+  <button class="no" onclick="no()">NO</button>
+</div>
+
+<script>
+function yes() {
+  document.getElementById("content").innerHTML = `
+    <h2>💖 Valentine’s Invitation 💖</h2>
+    <p>You are warmly invited to be prepared from:</p>
+    <p><strong>🕑 14H00</strong><br>
+    <strong>📅 14 February 2026</strong></p>
+    <p><strong>Dress Code:</strong> Semi-Formal ✨</p>
+    <p>I can’t wait 💕</p>
+  `;
+}
+
+function no() {
+  document.getElementById("content").innerHTML = `
+    <h2>😢 Are you sure?</h2>
+    <button class="yes" onclick="yes()">YES</button>
+    <button class="no" onclick="forcedYes()">NO</button>
+  `;
+}
+
+function forcedYes() {
+  document.getElementById("content").innerHTML = `
+    <h2>✅ Request Declined</h2>
+    <p>Your request has been declined.</p>
+    <p>You have now been <strong>automatically accepted</strong> 💖</p>
+    <hr>
+    <h3>💖 Valentine’s Invitation 💖</h3>
+    <p><strong>🕑 14H00</strong><br>
+    <strong>📅 14 February 2026</strong></p>
+    <p><strong>Dress Code:</strong> Semi-Formal ✨</p>
+  `;
+}
+</script>
+
+</body>
+</html>
